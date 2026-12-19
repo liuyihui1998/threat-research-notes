@@ -88,6 +88,11 @@ Exploit.CVE-2026-43499                                 (Ikarus)
 - The Record: *Scammers deploy new Android and iOS malware*
 - Public sample intelligence: VirusTotal, Hybrid Analysis, Koodous (all three host the Android build; Koodous gates downloads to paid tiers)
 
+## Notes
+
+- [DarkSwordBroker — iOS companion of the AuroraEx campaign](notes/darkswordbroker-ios.md)
+- [AuroraEx / GhostBroker — public sample availability verification log](notes/auroraex-verification-log.md)
+
 ---
 
 *Author: liuyihui1998 — threat intelligence researcher. This note synthesizes ESET's public research with my own cross-platform verification of public telemetry; no sandbox detonation was performed in preparing it. Contact: via GitHub issues.*
